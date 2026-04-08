@@ -16,14 +16,23 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.user.openlauncher",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true
     },
+    "plugins": [
+      "./withAndroidLauncher.js"
+    ],
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f6b07c89-7436-4652-8b6f-796704c063ff"
+      }
     }
   }
 }

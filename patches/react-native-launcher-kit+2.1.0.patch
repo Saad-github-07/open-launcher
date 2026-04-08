@@ -1,0 +1,12 @@
+diff --git a/node_modules/react-native-launcher-kit/android/build.gradle b/node_modules/react-native-launcher-kit/android/build.gradle
+index ad96417..2214485 100644
+--- a/node_modules/react-native-launcher-kit/android/build.gradle
++++ b/node_modules/react-native-launcher-kit/android/build.gradle
+@@ -31,6 +31,7 @@ def getExtOrIntegerDefault(name) {
+ }
+ 
+ android {
++  namespace "com.launcherkit"
+   compileSdkVersion getExtOrIntegerDefault("compileSdkVersion")
+ 
+   defaultConfig {
